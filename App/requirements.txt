@@ -1,0 +1,12 @@
+fastapi
+python-dotenv
+uvicorn
+sqlalchemy
+pydantic
+pydantic[email]
+passlib
+bcrypt==4.0.1
+python-multipart
+python-jose[cryptography]
+pydantic-settings
+
